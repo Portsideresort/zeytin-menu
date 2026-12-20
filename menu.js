@@ -12,8 +12,8 @@ const strings = {
     zoom: 'Bild vergrößern', close: 'Schließen', prev: 'Vorheriges Gericht', next: 'Nächstes Gericht'
   },
   tr: {
-    menu: 'Gece Menüsü', drinks: 'Soft içecekler ücretsizdir', lang: 'Dil',
-    complimentary: 'Tüm menü her gece ücretsiz',
+    menu: 'Gece Menüsü', drinks: 'Soft içecekler dâhil', lang: 'Dil',
+    complimentary: 'Her gece tüm menü konaklamanıza dâhil',
     items: ['Günün Çorbası', 'Cheeseburger', 'Hamburger', 'Tavuk Nugget', 'Patates Kızartması',
             'Soğan Halkası', 'Spagetti', 'Günün Salatası', 'Mevsim Meyvesi'],
     sauce: 'Günün sosu ile birlikte', fruit: 'Elma, armut ve portakal',
@@ -21,8 +21,8 @@ const strings = {
     zoom: 'Görseli büyüt', close: 'Kapat', prev: 'Önceki yemek', next: 'Sonraki yemek'
   },
   en: {
-    menu: 'Late Night Menu', drinks: 'Soft drinks are complimentary', lang: 'Language',
-    complimentary: 'All dishes are complimentary every night',
+    menu: 'Late Night Menu', drinks: 'Soft drinks included', lang: 'Language',
+    complimentary: 'All dishes are included every night',
     items: ['Soup of the Day', 'Cheeseburger', 'Hamburger', 'Chicken Nuggets', 'French Fries',
             'Onion Rings', 'Spaghetti', 'Salad of the Day', 'Seasonal Fruit'],
     sauce: 'With the sauce of the day', fruit: 'Apple, pear and orange',
@@ -30,8 +30,8 @@ const strings = {
     zoom: 'Enlarge image', close: 'Close', prev: 'Previous dish', next: 'Next dish'
   },
   ru: {
-    menu: 'Ночное меню', drinks: 'Прохладительные напитки бесплатно', lang: 'Язык',
-    complimentary: 'Каждую ночь всё меню бесплатно',
+    menu: 'Ночное меню', drinks: 'Прохладительные напитки включены', lang: 'Язык',
+    complimentary: 'Каждую ночь всё меню включено в стоимость',
     items: ['Суп дня', 'Чизбургер', 'Гамбургер', 'Куриные наггетсы', 'Картофель фри',
             'Луковые кольца', 'Спагетти', 'Салат дня', 'Сезонные фрукты'],
     sauce: 'С соусом дня', fruit: 'Яблоко, груша и апельсин',
