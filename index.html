@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#032f39">
+  <title>Zeytin · Nachtkarte | Port Side Resort Hotel</title>
+  <meta name="description" content="Zeytin À La Carte Restaurant · Port Side Resort Hotel · 23:00 – 02:00 · Softdrinks sind kostenlos.">
+  <link rel="icon" href="assets/olive.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="menu.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="sprig" viewBox="0 0 96 40">
+      <path d="M4 35C31 30 47 14 80 10M25 29Q34 19 38 10M49 18L61 24M61 14L70 9M33 26L42 30" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"/>
+      <path d="M31 22C29 11 38 4 48 1Q43 14 31 22M49 17Q52 3 70 2Q62 13 49 17M69 12Q79 3 94 7Q82 15 69 12M56 17Q71 12 85 25Q65 24 56 17M38 24Q55 21 65 37Q48 35 38 24M17 32Q31 27 45 37Q29 40 17 32" fill="currentColor"/>
+      <ellipse cx="22" cy="21" rx="4.4" ry="7.3" transform="rotate(25 22 21)" fill="currentColor"/>
+      <path d="M23 27L24 30" stroke="currentColor" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="zoom" viewBox="0 0 24 24">
+      <circle cx="10" cy="10" r="6.9"/><path d="m15.3 15.3 5.2 5.2M7.2 10h5.6M10 7.2v5.6"/>
+    </symbol>
+    <symbol id="angle" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  </svg>
+  <header>
+    <picture class="scene">
+      <source media="(max-width: 670px)" srcset="assets/img/mobile.webp">
+      <img src="assets/img/sea.webp" alt="" fetchpriority="high">
+    </picture>
+    <div class="top wrap">
+      <img class="logo" src="assets/img/hotel.webp" width="113" height="80" alt="Port Side Resort Hotel">
+      <nav aria-label="Sprache">
+        <a href="?lang=de" aria-current="true" lang="de" hreflang="de" aria-label="Deutsch" title="Deutsch">DE</a>
+        <a href="?lang=tr" lang="tr" hreflang="tr" aria-label="Türkçe" title="Türkçe">TR</a>
+        <a href="?lang=en" lang="en" hreflang="en" aria-label="English" title="English">EN</a>
+        <a href="?lang=ru" lang="ru" hreflang="ru" aria-label="Русский" title="Русский">RU</a>
+      </nav>
+    </div>
+    <div class="brand">
+      <svg aria-hidden="true" class="sprig"><use href="#sprig"/></svg>
+      <h1>Zeytin</h1>
+      <div class="restaurant" lang="fr">À la carte restaurant</div>
+      <div class="hours">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9.3"/><path d="M12 6.5V12l3.7 2.4"/>
+        </svg>
+        <span><time datetime="23:00">23:00</time> <span class="dash">–</span> <time datetime="02:00">02:00</time></span>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="menu-intro">
+      <div class="heading">
+        <svg class="icon moon" viewBox="0 0 36 36" aria-hidden="true">
+          <path d="M30.6 22.4A14.2 14.2 0 0 1 12.2 4.3a14.4 14.4 0 1 0 18.4 18.1Z"/>
+          <path d="M23.7 2.4q.5 6.2 6.2 6.6-5.7.6-6.2 6.9Q23 9.7 17.4 9q5.6-.4 6.3-6.6ZM31 13.5q.5 3.5 3.6 3.9-3.2.5-3.6 4-.4-3.5-3.6-4 3.2-.4 3.6-3.9" fill="currentColor" stroke="none"/>
+        </svg>
+        <h2>Nachtkarte</h2>
+      </div>
+      <p class="drinks">
+        <svg class="icon" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="m6 8 2.2 17h11L21 8H6Zm8.5 8 3.9-12.3L24 2M7 14q3-1.6 6.4 0t6.8 0"/>
+          <path d="M5.9 12.1A4.8 4.8 0 1 1 12.4 8M8.1 7.8 5.3 4.1"/>
+        </svg>
+        <span>Softdrinks sind kostenlos</span>
+      </p>
+    </div>
+    <ul class="grid">
+      <li><button type="button">
+        <img width="640" height="427" src="assets/img/cheeseburger.webp" alt="">
+        <span class="caption"><span class="name">Cheeseburger</span><svg class="icon" aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+      <li><button type="button">
+        <img width="640" height="427" src="assets/img/hamburger.webp" alt="">
+        <span class="caption"><span class="name">Hamburger</span><svg class="icon" aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+      <li><button type="button">
+        <img width="640" height="427" src="assets/img/nuggets.webp" alt="">
+        <span class="caption"><span class="name">Chicken Nuggets</span><svg class="icon" aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+      <li><button type="button">
+        <img width="640" height="427" src="assets/img/fries.webp" alt="">
+        <span class="caption"><span class="name">Pommes frites</span><svg class="icon" aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+      <li><button type="button">
+        <img width="640" height="400" src="assets/img/bolognese.webp" alt="">
+        <span class="caption"><span class="name">Spaghetti Bolognese</span><svg class="icon" aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+      <li><button type="button">
+        <img width="640" height="400" src="assets/img/napoli.webp" alt="">
+        <span class="caption"><span class="name">Spaghetti Napoli</span><svg class="icon" aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+      <li><button type="button">
+        <img width="640" height="427" src="assets/img/salad.webp" alt="">
+        <span class="caption"><span class="name">Salat</span><svg class="icon" aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+      <li><button type="button">
+        <img width="640" height="427" src="assets/img/fruit.webp" alt="">
+        <span class="caption"><span><span class="name">Obst der Saison</span><small>Apfel, Birne und Orange</small></span><svg class="icon" aria-hidden="true"><use href="#zoom"/></svg></span>
+      </button></li>
+    </ul>
+  </main>
+  <footer class="wrap">
+    <div class="ornament"><svg aria-hidden="true" class="sprig"><use href="#sprig"/></svg></div>
+    <p>Port Side Resort Hotel</p>
+    <small>Die Abbildungen dienen als Serviervorschlag.</small>
+  </footer>
+  <dialog aria-labelledby="dish">
+    <div class="viewer">
+      <button class="close" autofocus type="button" aria-label="Schließen"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+      <img alt="">
+      <div class="controls">
+        <button type="button" class="prev" aria-label="Vorheriges Gericht"><svg class="icon" aria-hidden="true"><use href="#angle"/></svg></button>
+        <div aria-live="polite"><h3 id="dish"></h3><small></small></div>
+        <button type="button" class="next" aria-label="Nächstes Gericht"><svg class="icon" aria-hidden="true"><use href="#angle"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
