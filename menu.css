@@ -49,8 +49,14 @@ h1{font:italic 500 clamp(6.7rem,8.3vw,8.8rem)/.97 var(--display);letter-spacing:
 .restaurant,.ornament{display:flex;align-items:center;justify-content:center;gap:18px;color:var(--gold)}
 .restaurant{font-size:.81rem;text-transform:uppercase;font-weight:700;letter-spacing:.32em;padding-left:.32em}
 .restaurant::before,.restaurant::after,.ornament::before,.ornament::after{content:"";width:48px;height:1px;background:currentColor;opacity:.72}
-.hours{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:1.09rem;font-weight:650;letter-spacing:.07em;font-variant-numeric:tabular-nums}
+.service{display:flex;align-items:center;gap:18px;margin-top:25px}
+.hours{display:flex;align-items:center;gap:10px;font-size:1.09rem;font-weight:650;letter-spacing:.07em;font-variant-numeric:tabular-nums}
 .hours .icon{color:var(--gold);width:1.22em;height:1.22em}
+.complimentary{
+  padding:9px 21px;border-radius:24px;color:#103334;text-shadow:none;
+  background:linear-gradient(105deg,#edca88,#ffedbc 52%,#f2d093);
+  font-size:1rem;line-height:1.35;font-weight:800;text-wrap:balance;
+}
 .dash{margin-inline:2px;font-weight:400}
 .menu-intro,.heading,.drinks,.caption,.controls{display:flex;align-items:center}
 .menu-intro{justify-content:space-between;gap:12px;margin:34px 0 22px}
@@ -70,7 +76,7 @@ h2{font:600 clamp(2.25rem,3vw,2.8rem)/1.1 var(--display);letter-spacing:-.025em}
 .caption .icon{color:#a08451;width:20px;height:20px}
 .name{font:600 clamp(1.32rem,1.77vw,1.58rem)/1.14 var(--display);letter-spacing:-.018em}
 small{display:block;font-size:.8rem;line-height:1.5;color:#657067}
-.caption small{margin-top:3px}
+.caption small{margin-top:3px;font-size:.875rem;line-height:1.4;color:#506057}
 footer{text-align:center;padding:40px 0 max(32px,env(safe-area-inset-bottom))}
 .ornament{color:var(--accent)}
 .ornament::before,.ornament::after{width:62px;opacity:.42}
@@ -124,7 +130,9 @@ h3{font:600 clamp(1.5rem,4vw,2.1rem)/1.15 var(--display)}
   h1{font-size:clamp(4.8rem,21vw,6rem);margin-bottom:.19em}
   .restaurant{font-size:.65rem;letter-spacing:.24em;gap:10px}
   .restaurant::after,.restaurant::before{width:26px}
-  .hours{margin-top:19px;font-size:.98rem;gap:8px}
+  .service{flex-direction:column;gap:12px;margin-top:15px;width:100%;padding-inline:var(--edge)}
+  .hours{font-size:.98rem;gap:8px}
+  .complimentary{font-size:.9rem;padding:8px 16px}
   .menu-intro{flex-direction:column;margin:21px 0 19px;gap:8px}
   .heading{gap:9px}
   h2{font-size:2.05rem}
@@ -136,7 +144,7 @@ h3{font:600 clamp(1.5rem,4vw,2.1rem)/1.15 var(--display)}
   .caption{padding:11px 10px;min-height:53px;gap:4px}
   .caption .icon{width:15px;height:15px}
   .name{font-size:clamp(1.09rem,4.78vw,1.34rem);line-height:1.1}
-  .caption small{font-size:.71rem}
+  .caption small{font-size:.79rem;text-wrap:balance}
   footer{padding-top:30px}
   .controls{padding:16px 10px;gap:4px}
   .viewer .close{top:8px;right:8px}

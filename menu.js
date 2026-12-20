@@ -5,34 +5,38 @@ const photo = viewer.querySelector('img');
 const strings = {
   de: {
     menu: 'Nachtkarte', drinks: 'Softdrinks sind kostenlos', lang: 'Sprache',
+    complimentary: 'Alle Speisen sind jede Nacht kostenlos',
     items: cards.map(card => card.querySelector('.name').textContent),
-    fruit: 'Apfel, Birne und Orange',
+    sauce: 'Mit der Sauce des Tages', fruit: 'Apfel, Birne und Orange',
     note: 'Die Abbildungen dienen als Serviervorschlag.',
     zoom: 'Bild vergrößern', close: 'Schließen', prev: 'Vorheriges Gericht', next: 'Nächstes Gericht'
   },
   tr: {
     menu: 'Gece Menüsü', drinks: 'Soft içecekler ücretsizdir', lang: 'Dil',
+    complimentary: 'Tüm menü her gece ücretsiz',
     items: ['Gecenin Çorbası', 'Cheeseburger', 'Hamburger', 'Tavuk Nugget', 'Patates Kızartması',
-            'Spagetti Bolonez', 'Spagetti Napoliten', 'Salata', 'Mevsim Meyveleri'],
-    fruit: 'Elma, armut ve portakal',
+            'Soğan Halkası', 'Spagetti', 'Günün Salatası', 'Mevsim Meyveleri'],
+    sauce: 'Günün sosuyla birlikte', fruit: 'Elma, armut ve portakal',
     note: 'Görseller temsilidir.',
     zoom: 'Görseli büyüt', close: 'Kapat', prev: 'Önceki yemek', next: 'Sonraki yemek'
   },
   en: {
     menu: 'Late Night Menu', drinks: 'Soft drinks are complimentary', lang: 'Language',
+    complimentary: 'All dishes are complimentary every night',
     items: ['Soup of the Night', 'Cheeseburger', 'Hamburger', 'Chicken Nuggets', 'French Fries',
-            'Spaghetti Bolognese', 'Spaghetti Napoletana', 'Salad', 'Seasonal Fruit'],
-    fruit: 'Apple, pear and orange',
+            'Onion Rings', 'Spaghetti', 'Salad of the Day', 'Seasonal Fruit'],
+    sauce: 'With the sauce of the day', fruit: 'Apple, pear and orange',
     note: 'Images are for illustration only.',
-    zoom: 'Enlarge photo', close: 'Close', prev: 'Previous dish', next: 'Next dish'
+    zoom: 'Enlarge image', close: 'Close', prev: 'Previous dish', next: 'Next dish'
   },
   ru: {
     menu: 'Ночное меню', drinks: 'Прохладительные напитки бесплатно', lang: 'Язык',
+    complimentary: 'Каждую ночь всё меню бесплатно',
     items: ['Суп вечера', 'Чизбургер', 'Гамбургер', 'Куриные наггетсы', 'Картофель фри',
-            'Спагетти болоньезе', 'Спагетти наполитана', 'Салат', 'Сезонные фрукты'],
-    fruit: 'Яблоко, груша и апельсин',
+            'Луковые кольца', 'Спагетти', 'Салат дня', 'Сезонные фрукты'],
+    sauce: 'С соусом дня', fruit: 'Яблоко, груша и апельсин',
     note: 'Внешний вид блюд может отличаться от изображений.',
-    zoom: 'Увеличить фото', close: 'Закрыть', prev: 'Предыдущее блюдо', next: 'Следующее блюдо'
+    zoom: 'Увеличить изображение', close: 'Закрыть', prev: 'Предыдущее блюдо', next: 'Следующее блюдо'
   }
 };
 
@@ -48,12 +52,14 @@ function setLanguage() {
     else link.removeAttribute('aria-current');
   });
   document.querySelector('h2').textContent = copy.menu;
+  document.querySelector('.complimentary').textContent = copy.complimentary;
   document.querySelector('.drinks span').textContent = copy.drinks;
   document.querySelector('footer small').textContent = copy.note;
-  document.querySelector('.caption small').textContent = copy.fruit;
   cards.forEach((card, index) => {
     card.querySelector('.name').textContent = copy.items[index];
-    card.setAttribute('aria-label', [copy.items[index], card.querySelector('small')?.textContent, copy.zoom].filter(Boolean).join('. '));
+    const detail = card.querySelector('[data-detail]');
+    if (detail) detail.textContent = copy[detail.dataset.detail];
+    card.setAttribute('aria-label', [copy.items[index], detail?.textContent, copy.zoom].filter(Boolean).join('. '));
     card.setAttribute('aria-haspopup', 'dialog');
   });
   for (const name of ['prev','next','close']) {

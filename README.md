@@ -9,7 +9,7 @@ QR kod ana adresi açar. Menü Almanca başlar. Misafirler üstteki dil düğmel
 ## Güncelleme
 
 - Saatleri ve Almanca yemek adlarını `index.html` içinde düzenleyin. Diğer dil metinleri ve içecek bilgisi `menu.js` içindedir. Yemeklerin sırası dört dilde aynı olmalıdır.
-- Temsili görselleri değiştirmek için `assets/img` içindeki küçük ve `-large.webp` uzantılı büyük dosyaları aynı adlarla yenileyin. Yatay 3:2 oranındaki fotoğraflar uygundur.
+- Temsili görselleri değiştirmek için `assets/art` içindeki küçük ve `-large.webp` uzantılı büyük dosyaları aynı adlarla yenileyin. Yatay 3:2 oranındaki çizimler uygundur.
 - GitHub Pages, `main` dalının kök dizininden yayımlanır. Ana adres değişmediği sürece basılı QR kod güncel menüyü açar.
 - Yerel önizleme için proje dizininde `python3 -m http.server 8000` çalıştırıp [menüyü açın](http://localhost:8000/).
 
