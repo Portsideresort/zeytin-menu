@@ -4,8 +4,8 @@ const viewer = document.querySelector('dialog');
 const photo = viewer.querySelector('img');
 const strings = {
   de: {
-    menu: 'Nachtkarte', drinks: 'Softdrinks sind kostenlos', lang: 'Sprache',
-    complimentary: 'Alle Speisen sind jede Nacht kostenlos',
+    menu: 'Nachtkarte', drinks: 'Softdrinks inklusive', lang: 'Sprache',
+    complimentary: 'Alle Speisen sind jede Nacht inklusive',
     items: cards.map(card => card.querySelector('.name').textContent),
     sauce: 'Mit der Sauce des Tages', fruit: 'Apfel, Birne und Orange',
     note: 'Die Abbildungen dienen als Serviervorschlag.',
