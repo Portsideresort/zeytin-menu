@@ -12,7 +12,7 @@ const strings = {
   },
   tr: {
     menu: 'Gece Menüsü', drinks: 'Soft içecekler ücretsizdir', lang: 'Dil',
-    items: ['Cheeseburger', 'Hamburger', 'Tavuk Nugget', 'Patates Kızartması',
+    items: ['Gecenin Çorbası', 'Cheeseburger', 'Hamburger', 'Tavuk Nugget', 'Patates Kızartması',
             'Spagetti Bolonez', 'Spagetti Napoliten', 'Salata', 'Mevsim Meyveleri'],
     fruit: 'Elma, armut ve portakal',
     note: 'Görseller temsilidir.',
@@ -20,7 +20,7 @@ const strings = {
   },
   en: {
     menu: 'Late Night Menu', drinks: 'Soft drinks are complimentary', lang: 'Language',
-    items: ['Cheeseburger', 'Hamburger', 'Chicken Nuggets', 'French Fries',
+    items: ['Soup of the Night', 'Cheeseburger', 'Hamburger', 'Chicken Nuggets', 'French Fries',
             'Spaghetti Bolognese', 'Spaghetti Napoletana', 'Salad', 'Seasonal Fruit'],
     fruit: 'Apple, pear and orange',
     note: 'Images are for illustration only.',
@@ -28,7 +28,7 @@ const strings = {
   },
   ru: {
     menu: 'Ночное меню', drinks: 'Прохладительные напитки бесплатно', lang: 'Язык',
-    items: ['Чизбургер', 'Гамбургер', 'Куриные наггетсы', 'Картофель фри',
+    items: ['Суп вечера', 'Чизбургер', 'Гамбургер', 'Куриные наггетсы', 'Картофель фри',
             'Спагетти болоньезе', 'Спагетти наполитана', 'Салат', 'Сезонные фрукты'],
     fruit: 'Яблоко, груша и апельсин',
     note: 'Внешний вид блюд может отличаться от изображений.',

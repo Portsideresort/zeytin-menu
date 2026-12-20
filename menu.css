@@ -59,7 +59,7 @@ h1{font:italic 500 clamp(6.7rem,8.3vw,8.8rem)/.97 var(--display);letter-spacing:
 h2{font:600 clamp(2.25rem,3vw,2.8rem)/1.1 var(--display);letter-spacing:-.025em}
 .drinks{gap:9px;font-size:.95rem;font-weight:650;line-height:1.4}
 .drinks .icon{color:var(--accent);width:27px;height:27px}
-.grid{display:grid;list-style:none;padding:0;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,1.7vw,26px)}
+.grid{display:grid;list-style:none;padding:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.7vw,26px)}
 .grid button{
   width:100%;height:100%;display:flex;flex-direction:column;overflow:hidden;
   text-align:start;border-radius:16px;background:#fffefa;
@@ -104,6 +104,11 @@ h3{font:600 clamp(1.5rem,4vw,2.1rem)/1.15 var(--display)}
 @media (max-width:940px){
   .brand{padding-top:60px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .soup{grid-column:1 / -1}
+  .soup button{flex-direction:row}
+  .soup img{width:42%}
+  .soup .caption{padding-inline:5%}
+  .soup .name{font-size:clamp(1.21rem,5.3vw,2rem)}
   .caption{padding:14px 18px}
   .name{font-size:1.6rem}
   .caption .icon{width:20px;height:20px}
